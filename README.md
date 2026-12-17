@@ -1,3 +1,11 @@
+# Milk quality modelling | Research release v1.0.0
+
+[Data and code availability](AVAILABILITY.md) · [Sample data](data/) · [Reproduction instructions](analysis/) · [Measured results](analysis/reference/metrics.csv) · [Historical source](archive/)
+
+**Scope** This release documents a retrospective seven-target reanalysis. Use analysis/run.py for reproduction. The 47 archived scripts include simulations and superseded methods. The web demo uses separate frozen parameters. Its historical dashboard metrics are simulated. See archive/README.md for provenance.
+
+**论文复核** 请使用 analysis 目录复算。历史脚本保留供核查，旧网站仪表盘的模拟数据不得用于论文。网站模型与复核模型分开保存。下列旧版网站开发说明中的本地 Flask 训练功能依赖仓库外的 yc.csv。
+
 # MilkSense · Milk Quality Prediction
 
 [中文](#中文) · [English](#english)

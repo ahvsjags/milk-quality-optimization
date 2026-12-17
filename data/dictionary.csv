@@ -1,0 +1,94 @@
+position,field,website_field,role,unit,scale,minimum,maximum,negative_count
+1,1-Octene,1-Octene,predictor,µg/kg,,0.0,5.420092371,0
+2,"2,3-Butanedione","2,3-Butanedione",predictor,µg/kg,,0.0,6.115208415,0
+3,2-Butanol,2-Butanol,predictor,µg/kg,,0.0,0.033735076,0
+4,Butyl acetate,Butyl acetate,predictor,µg/kg,,0.0,77.23047269,0
+5,Dimethyl disulfide,Dimethyl disulfide,predictor,µg/kg,,0.0,23.2468816,0
+6,3-Hexanone,3-Hexanone,predictor,µg/kg,,0.025716431,11.37821791,0
+7,Hexanal,Hexanal,predictor,µg/kg,,0.005812787,24.17096632,0
+8,Pentyl formate,Pentyl formate,predictor,µg/kg,,0.0,2.532512627,0
+9,1-Butanol,1-Butanol,predictor,µg/kg,,0.006950385,2.31973672,0
+10,5-Methyl-2-hexanone,5-Methyl-2-hexanone,predictor,µg/kg,,0.0,10.66963071,0
+11,Limonene,Limonene,predictor,µg/kg,,0.0,29.15038414,0
+12,2-Heptanone,2-Heptanone,predictor,µg/kg,,0.097160355,260.6604805,0
+13,3-Hexanol,3-Hexanol,predictor,µg/kg,,-0.00322982,0.872035111,1
+14,2-Methyl-1-butanol,2-Methyl-1-butanol,predictor,µg/kg,,0.0,0.652991752,0
+15,4-Octanone,4-Octanone,predictor,µg/kg,,0.0,0.708752004,0
+16,Ethyl caproate,Ethyl caproate,predictor,µg/kg,,0.0,9.099880684,0
+17,Styrene,Styrene,predictor,µg/kg,,0.0,209.1543047,0
+18,1-Pentanol,1-Pentanol,predictor,µg/kg,,0.0,3.079352778,0
+19,Hexyl acetate,Hexyl acetate,predictor,µg/kg,,0.0,0.167802659,0
+20,Acetoin,Acetoin,predictor,µg/kg,,0.0,0.43657687,0
+21,2-Octanone,2-Octanone,predictor,µg/kg,,0.00036628,1.534167307,0
+22,Octanal,Octanal,predictor,µg/kg,,0.003749428,2.680560574,0
+23,3-Methyl-1-pentanol,3-Methyl-1-pentanol,predictor,µg/kg,,0.0,3.316483345,0
+24,6-Methyl-5-hepten-2-one,6-Methyl-5-hepten-2-one,predictor,µg/kg,,0.013619494,1.384758415,0
+25,1-Hexanol,1-Hexanol,predictor,µg/kg,,0.026885155,7.506864562,0
+26,3-Nonanone,3-Nonanone,predictor,µg/kg,,0.0,0.172958362,0
+27,Dimethyl trisulfide,Dimethyl trisulfide,predictor,µg/kg,,0.0,11.81547202,0
+28,2-Nonanone,2-Nonanone,predictor,µg/kg,,0.0,16.26605027,0
+29,Nonanal,Nonanal,predictor,µg/kg,,0.0,7.976730146,0
+30,Ethyl caprylate,Ethyl caprylate,predictor,µg/kg,,0.0,0.872384695,0
+31,(E)-2-Octenal,(E)-2-Octenal,predictor,µg/kg,,0.0,1.619417562,0
+32,1-Octen-3-ol,1-Octen-3-ol,predictor,µg/kg,,0.000340948,5.973363263,0
+33,1-Heptanol,1-Heptanol,predictor,µg/kg,,0.067631048,5.463074412,0
+34,Acetic acid,Acetic acid,predictor,µg/kg,,0.0,12.17510277,0
+35,2-Ethyl-1-hexanol,2-Ethyl-1-hexanol,predictor,µg/kg,,0.054243397,6.590687923,0
+36,2-Decanone,2-Decanone,predictor,µg/kg,,0.0,0.151780021,0
+37,Benzaldehyde,Benzaldehyde,predictor,µg/kg,,0.0,16.01939747,0
+38,(E)-2-Nonenal,(E)-2-Nonenal,predictor,µg/kg,,0.0,0.706518946,0
+39,Propanoic acid,Propanoic acid,predictor,µg/kg,,0.0,0.688840507,0
+40,1-Octanol,1-Octanol,predictor,µg/kg,,0.022918813,2.397256861,0
+41,Dimethyl sulfoxide,Dimethyl sulfoxide,predictor,µg/kg,,0.0,0.491476921,0
+42,2-Furanmethanol,2-Furanmethanol,predictor,µg/kg,,0.0,0.128840358,0
+43,2-Undecanone,2-Undecanone,predictor,µg/kg,,0.006674039,11.15837529,0
+44,(E)-2-Octenol,(E)-2-Octenol,predictor,µg/kg,,0.0,1.254281518,0
+45,Ethyl caprate,Ethyl caprate,predictor,µg/kg,,0.0,0.491802019,0
+46,Butyric acid,Butyric acid,predictor,µg/kg,,0.0,78.04770522,0
+47,γ-Butyrolactone,污-Butyrolactone,predictor,µg/kg,,0.0,0.729827416,0
+48,Acetophenone,Acetophenone,predictor,µg/kg,,0.003074536,3.043719471,0
+49,"3,7-Dimethyl-1-octanol","3,7-Dimethyl-1-octanol",predictor,µg/kg,,0.002361828,0.167130636,0
+50,Isovaleric acid,Isovaleric acid,predictor,µg/kg,,0.0,0.415173966,0
+51,3-Furanmethanol,3-Furanmethanol,predictor,µg/kg,,-0.000510091,26.22535944,1
+52,1-Nonanol,1-Nonanol,predictor,µg/kg,,0.0,0.137519045,0
+53,Pentanoic acid,Pentanoic acid,predictor,µg/kg,,0.0,2.831533621,0
+54,2(5H)-Furanone,2(5H)-Furanone,predictor,µg/kg,,0.0,3.438859169,0
+55,3-Methylpentanoic acid,3-Methylpentanoic acid,predictor,µg/kg,,0.0,1.45477e-05,0
+56,δ-Hexalactone,汛-Hexalactone,predictor,µg/kg,,0.0,1.230215261,0
+57,2-Tridecanone,2-Tridecanone,predictor,µg/kg,,0.0,2.513455908,0
+58,2-Phenylethyl acetate,2-Phenylethyl acetate,predictor,µg/kg,,0.0,0.060444952,0
+59,Hexanoic acid,Hexanoic acid,predictor,µg/kg,,0.109059038,264.0973799,0
+60,Dimethyl sulfone,Dimethyl sulfone,predictor,µg/kg,,0.005346697,17.0589155,0
+61,2-Hydroxy-5-methylacetophenone,2-Hydroxy-5-methylacetophenone,predictor,µg/kg,,0.0,0.139202401,0
+62,2-Ethyl-1-hexanoic acid,2-Ethyl-1-hexanoic acid,predictor,µg/kg,,0.003479725,0.50294468,0
+63,Heptanoic acid,Heptanoic acid,predictor,µg/kg,,0.0,9.185550959,0
+64,1-Dodecanol,1-Dodecanol,predictor,µg/kg,,0.0,0.137375982,0
+65,δ-Octalactone,汛-Octalactone,predictor,µg/kg,,0.0,6.346557705,0
+66,Phenol,Phenol,predictor,µg/kg,,0.018654414,0.689521272,0
+67,2-Pentadecanone,2-Pentadecanone,predictor,µg/kg,,0.0,1.158379982,0
+68,Furaneol,Furaneol,predictor,µg/kg,,0.0,0.618777712,0
+69,γ-Nonalactone,污-Nonalactone,predictor,µg/kg,,0.0,0.705331303,0
+70,Ethyl myristate,Ethyl myristate,predictor,µg/kg,,0.0,2.665883398,0
+71,Pantolactone,Pantolactone,predictor,µg/kg,,0.015281361,4.088701207,0
+72,Octanoic acid,Octanoic acid,predictor,µg/kg,,0.026802162,44.68851021,0
+73,δ-Nonalactone,汛-Nonalactone,predictor,µg/kg,,0.0017009,0.20012957,0
+74,Nonanoic acid,Nonanoic acid,predictor,µg/kg,,0.0,4.980406157,0
+75,δ-Decalactone,汛-Decalactone,predictor,µg/kg,,0.0,31.95623877,0
+76,Methyl palmitate,Methyl palmitate,predictor,µg/kg,,0.0,2.256649794,0
+77,Ethyl palmitate,Ethyl palmitate,predictor,µg/kg,,0.0,0.136965653,0
+78,Decanoic acid,Decanoic acid,predictor,µg/kg,,0.0,190.9125532,0
+79,"2,4-Di-tert-butylphenol","2,4-Di-tert-butylphenol",predictor,µg/kg,,0.0,9.78919134,0
+80,9-Decenoic acid,9-Decenoic acid,predictor,µg/kg,,0.0,4.647823043,0
+81,Undecanoic acid,Undecanoic acid,predictor,µg/kg,,0.0,1.949869965,0
+82,γ-Dodecalactone,污-Dodecalactone,predictor,µg/kg,,0.002302623,0.200921156,0
+83,Undecylenic acid,Undecylenic acid,predictor,µg/kg,,0.0,1.214869202,0
+84,δ-Dodecalactone,汛-Dodecalactone,predictor,µg/kg,,0.0,14.91091904,0
+85,Dodecanoic acid,Dodecanoic acid,predictor,µg/kg,,0.0,22.84533811,0
+86,Tetradecanoic acid,Tetradecanoic acid,predictor,µg/kg,,0.0,10.71396131,0
+87,Milky,Milky,response,score,0–5,1.5,4.0,0
+88,Fatty,Fatty,response,score,0–5,1.1,4.0,0
+89,Cooked,Cooked,response,score,0–5,0.4,3.0,0
+90,Oxidized,Oxidized,response,score,0–5,0.7,3.3,0
+91,Sweet,Sweet,response,score,0–5,0.8,3.8,0
+92,Fresh,Fresh,response,score,0–5,0.1,2.4,0
+93,Preference,Preference,response,score,"0–9 in workbook; 0–10 web display, verify",2.9,7.0,0

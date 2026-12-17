@@ -1,0 +1,3 @@
+# Historical source archive
+
+These 47 project scripts are preserved for provenance only. Original paths, auxiliary inputs and package versions may differ. No files here are imported by the reanalysis. Old target lists include nutritional endpoints and some scripts use other split ratios or select features before splitting. The generate_r2_70_results.py scripts simulate performance metrics and impose an R² floor. Do not use those tables, the old dashboard, its interpolated curves or static/downloads/optimization_results.csv as empirical evidence. The six frozen sensory parameter sets match presets in the historical generator. Their optimality has not been established. For measured results use analysis/reference only.
